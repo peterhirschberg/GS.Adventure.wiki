@@ -8,6 +8,7 @@
 
 - [ ] Dragon movement **(In Progress)**
 - [ ] Joystick support
+- [ ] Sound effects
 - [ ] Bat movement
 - [ ] Magnet
 - [ ] Bridge
