@@ -9,7 +9,6 @@
 - [ ] Joystick support
 - [ ] Sound effects
 - [ ] Bat movement
-- [ ] Magnet
 - [ ] Catacomb bug fixes
 - [ ] Game selection screen
 - [ ] Fix crash on exit
