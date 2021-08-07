@@ -2,14 +2,12 @@
 
 - W/A/S/D - direction
 - SPACE - drop carried item
-- '1' - Respawn
+- '1' - Respawn/Reset/Start Game
+- '2' - Select Game
 
 # Todo list
 
 - [ ] Joystick support
-- [ ] Sound effects
-- [ ] Bat movement
-- [ ] Game selection screen
 - [ ] Fix crash on exit
 
 
