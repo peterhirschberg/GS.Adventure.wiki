@@ -1,13 +1,15 @@
 # Controls
 
-- W/A/S/D - direction
-- SPACE - drop carried item
-- '1' - Respawn/Reset/Start Game
-- '2' - Select Game
+- **WASD** - direction
+- **SPACE** - drop carried item
+
+- **'1'** - Respawn/Reset/Start Game
+- **'2'** - Select Game
+
+- **'J'** - Enable / Toggle Joystick support
 
 # Todo list
 
-- [ ] Joystick support
 - [ ] Fix crash on exit
 
 
